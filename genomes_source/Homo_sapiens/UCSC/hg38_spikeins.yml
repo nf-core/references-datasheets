@@ -1,0 +1,10 @@
+# UCSC hg38 with the lambda (J02459.1) and pUC19 (M77789.2) methylation spike-in controls
+# The fasta files are concatenated into one fasta by nf-core/references
+- genome: hg38_spikeins
+  fasta:
+    - https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.gz
+    - s3://nf-core-references/genomes/Escherichia_phage_lambda/NCBI/J02459.1/Sequence/WholeGenomeFasta/lambda_J02459.1.fa.gz
+    - s3://nf-core-references/genomes/Cloning_vector_pUC19/NCBI/M77789.2/Sequence/WholeGenomeFasta/pUC19_M77789.2.fa.gz
+  mito_name: chrM
+  reference_source: UCSC
+  species: Homo_sapiens
