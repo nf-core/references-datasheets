@@ -1,0 +1,5 @@
+- genome: M77789.2
+  reference_source: NCBI
+  species: Cloning_vector_pUC19
+  fasta: "${params.references_base_path}/genomes/Cloning_vector_pUC19/NCBI/M77789.2/Sequence/WholeGenomeFasta/pUC19_M77789.2.fa.gz"
+  readme: "${params.references_base_path}/genomes/Cloning_vector_pUC19/NCBI/M77789.2/Sequence/WholeGenomeFasta/README.md"
