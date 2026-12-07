@@ -6,5 +6,6 @@
     - https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/840/245/GCF_000840245.1_ViralProj14204/GCF_000840245.1_ViralProj14204_genomic.fna.gz
     - s3://nf-core-references/genomes/Cloning_vector_pUC19/NCBI/M77789.2/Sequence/WholeGenomeFasta/pUC19_M77789.2.fa.gz
   mito_name: chrM
+  readme: https://raw.githubusercontent.com/nf-core/references-datasheets/latest/genomes_source/Homo_sapiens/UCSC/hg38_spikeins.md
   reference_source: UCSC
   species: Homo_sapiens
