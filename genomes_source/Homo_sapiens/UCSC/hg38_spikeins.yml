@@ -1,5 +1,3 @@
-# UCSC hg38 with the lambda (GCF_000840245.1, NC_001416.1) and pUC19 (M77789.2) methylation spike-in controls
-# The fasta files are concatenated into one fasta by nf-core/references
 - genome: hg38_spikeins
   fasta:
     - https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.gz
