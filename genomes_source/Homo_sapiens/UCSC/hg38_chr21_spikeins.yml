@@ -1,6 +1,6 @@
 - genome: hg38_chr21_spikeins
   fasta:
-    - https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr21.fa.gz
+    - https://raw.githubusercontent.com/nf-core/test-datasets/references/references/GRCh38_chr21/GRCh38_chr21.fa
     - https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/840/245/GCF_000840245.1_ViralProj14204/GCF_000840245.1_ViralProj14204_genomic.fna.gz
     - s3://nf-core-references/genomes/Cloning_vector_pUC19/NCBI/M77789.2/Sequence/WholeGenomeFasta/pUC19_M77789.2.fa.gz
   mito_name: chrM
