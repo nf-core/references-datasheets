@@ -1,0 +1,5 @@
+- genome: hg38
+  fasta: https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.gz
+  mito_name: chrM
+  reference_source: UCSC
+  species: Homo_sapiens
