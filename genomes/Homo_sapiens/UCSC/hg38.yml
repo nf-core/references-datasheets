@@ -1,0 +1,8 @@
+- genome: hg38
+  reference_source: UCSC
+  species: Homo_sapiens
+  bismark_bowtie2_combined_index: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38/Sequence/BismarkCombinedIndex/3.6.0/Bowtie2/"
+  bismark_hisat2_combined_index: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38/Sequence/BismarkCombinedIndex/3.6.0/Hisat2/"
+  fasta: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38/Sequence/WholeGenomeFasta/hg38.fa"
+  fasta_fai: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38/Sequence/WholeGenomeFasta/hg38.fa.fai"
+  mito_name: chrM
