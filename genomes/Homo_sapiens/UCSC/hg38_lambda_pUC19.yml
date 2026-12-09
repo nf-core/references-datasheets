@@ -1,0 +1,8 @@
+- genome: hg38_lambda_pUC19
+  reference_source: UCSC
+  species: Homo_sapiens
+  bwamem1_index: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_lambda_pUC19/Sequence/BWAIndex/0.7.19/"
+  bwamem3meth_index: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_lambda_pUC19/Sequence/BWAmem3MethIndex/0.18.0/"
+  fasta: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_lambda_pUC19/Sequence/WholeGenomeFasta/hg38_lambda_pUC19.fasta"
+  fasta_fai: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_lambda_pUC19/Sequence/WholeGenomeFasta/hg38_lambda_pUC19.fasta.fai"
+  mito_name: chrM
