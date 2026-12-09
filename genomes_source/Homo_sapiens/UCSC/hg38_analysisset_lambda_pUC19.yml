@@ -1,4 +1,4 @@
-- genome: hg38_analysisSet_lambda_pUC19
+- genome: hg38_analysisset_lambda_pUC19
   fasta:
     - https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/analysisSet/hg38.analysisSet.fa.gz
     - https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/840/245/GCF_000840245.1_ViralProj14204/GCF_000840245.1_ViralProj14204_genomic.fna.gz

@@ -1,4 +1,4 @@
-- genome: hg38_analysisSet
+- genome: hg38_analysisset
   fasta: https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/analysisSet/hg38.analysisSet.fa.gz
   mito_name: chrM
   reference_source: UCSC
