@@ -1,0 +1,11 @@
+- genome: hg38_analysisset_lambda_pUC19
+  reference_source: UCSC
+  species: Homo_sapiens
+  bismark_bowtie2_combined_index: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_analysisset_lambda_pUC19/Sequence/BismarkCombinedIndex/3.6.0/Bowtie2/"
+  bismark_hisat2_combined_index: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_analysisset_lambda_pUC19/Sequence/BismarkCombinedIndex/3.6.0/Hisat2/"
+  bwamem1_index: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_analysisset_lambda_pUC19/Sequence/BWAIndex/0.7.19/"
+  bwamem3meth_index: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_analysisset_lambda_pUC19/Sequence/BWAmem3MethIndex/0.18.0/"
+  bwameth_index: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_analysisset_lambda_pUC19/Sequence/BwamethIndex/0.2.10/"
+  fasta: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_analysisset_lambda_pUC19/Sequence/WholeGenomeFasta/hg38_analysisset_lambda_pUC19.fasta"
+  fasta_fai: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_analysisset_lambda_pUC19/Sequence/WholeGenomeFasta/hg38_analysisset_lambda_pUC19.fasta.fai"
+  mito_name: chrM

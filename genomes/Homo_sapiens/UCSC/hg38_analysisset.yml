@@ -1,0 +1,11 @@
+- genome: hg38_analysisset
+  reference_source: UCSC
+  species: Homo_sapiens
+  bismark_bowtie2_combined_index: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_analysisset/Sequence/BismarkCombinedIndex/3.6.0/Bowtie2/"
+  bismark_hisat2_combined_index: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_analysisset/Sequence/BismarkCombinedIndex/3.6.0/Hisat2/"
+  bwamem1_index: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_analysisset/Sequence/BWAIndex/0.7.19/"
+  bwamem3meth_index: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_analysisset/Sequence/BWAmem3MethIndex/0.18.0/"
+  bwameth_index: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_analysisset/Sequence/BwamethIndex/0.2.10/"
+  fasta: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_analysisset/Sequence/WholeGenomeFasta/hg38.analysisSet.fa"
+  fasta_fai: "${params.references_base_path}/genomes/Homo_sapiens/UCSC/hg38_analysisset/Sequence/WholeGenomeFasta/hg38.analysisSet.fa.fai"
+  mito_name: chrM
