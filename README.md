@@ -28,6 +28,12 @@ To use a references yaml file in an nf-core pipeline, a link toward the raw refe
 Using the `latest` branch will ensure that the latest datasheets are used.
 It is recommended to use a specific commit to pin a specific version of a datasheet and the corresponding references.
 
+## Data immutability
+
+Files in `s3://nf-core-references` are immutable once a datasheet in [genomes/](https://github.com/nf-core/references-datasheets/tree/latest/genomes) points to them: they are never modified or deleted.
+A rebuild, for example with a new tool version, is published under a new path, and the datasheet is updated to point to it.
+A pinned datasheet commit therefore always resolves to the same files.
+
 ## Contributions and Support
 
 For further information or help, don't hesitate to get in touch on the [Slack `#references` channel](https://nfcore.slack.com/channels/references) (you can join with [this invite](https://nf-co.re/join/slack)).
